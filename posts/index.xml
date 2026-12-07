@@ -1,4 +1,6 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>所有文章 - Gethin</title><link>https://blog.gethin.online/posts/</link><description>所有文章 | Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Sat, 28 Nov 2026 14:50:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/posts/" rel="self" type="application/rss+xml"/><item><title>我用 AI 做了六个东西，最难的从来不是让它写代码</title><link>https://blog.gethin.online/six-projects-with-ai/</link><pubDate>Sat, 28 Nov 2026 14:50:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/six-projects-with-ai/</guid><description>&lt;div class="featured-image">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>所有文章 - Gethin</title><link>https://blog.gethin.online/posts/</link><description>所有文章 | Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Sun, 06 Dec 2026 12:40:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/posts/" rel="self" type="application/rss+xml"/><item><title>双语字幕的两条链路：局域网跑本机，公网直连云</title><link>https://blog.gethin.online/bilingual-subtitles-two-paths/</link><pubDate>Sun, 06 Dec 2026 12:40:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/bilingual-subtitles-two-paths/</guid><description>&lt;div class="featured-image">
+                &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
+            &lt;/div>一块 ESP32 开发板上的实时中英字幕。为了「在家便宜、出门能用」，把 ASR 拆成两条链路：局域网把 PCM 推给 Mac 上的 SenseVoice，公网让设备直连 ModelHub。拆开之后踩到一个很典型的嵌入式坑——切公网立刻重启，core dump 指向 TLS 握手，根因是一个 5120 字节的任务栈。</description></item><item><title>我用 AI 做了六个东西，最难的从来不是让它写代码</title><link>https://blog.gethin.online/six-projects-with-ai/</link><pubDate>Sat, 28 Nov 2026 14:50:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/six-projects-with-ai/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
             &lt;/div>六个看起来毫不相干的 AI 项目：家庭资产小程序、把游戏搬进微信、自托管量化平台、60 秒短片产线、Scrum 多智能体框架、一块能摸到的开发板。每个只讲一件事：AI 在哪儿做得漂亮，又在哪儿让我以为做对了。</description></item><item><title>.NET 10 知识整理</title><link>https://blog.gethin.online/dotnet-10-notes/</link><pubDate>Wed, 11 Nov 2026 13:38:16 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/dotnet-10-notes/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
@@ -2103,37 +2105,4 @@ A 达成共识</p>
 <li>日志：把日志当作事件流，微服务架构中服务数量的爆发需要具备调用链分析能力，快速定位故障。</li>
 <li>管理进程：把后台管理任务当作一次性进程运行，一些工具类在生产环境上的操作可能是一次性的，因此最好把它们放在生产环境中执行，而不是本地。</li>
 </ul>
-<p>12 要素应用为我们提供了很好的架构指导，帮助我们：</p>]]></description></item><item><title>测试评审方法</title><link>https://blog.gethin.online/test-and-review-methodologies/</link><pubDate>Thu, 30 Sep 2021 09:05:43 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/test-and-review-methodologies/</guid><description><![CDATA[<div class="featured-image">
-                <img src="/images/content.jpg" referrerpolicy="no-referrer">
-            </div><h2 id="测试方法">测试方法</h2>
-<h3 id="软件测试阶段">软件测试阶段</h3>
-<ol>
-<li>单元测试
-重点：模块接口，局部数据结构，重要的执行通路，出错处理通路，边界条件</li>
-<li>集成测试
-非渐增式，渐增式</li>
-<li>系统测试
-确认测试（需求说明书检查，软件配置复查），验收测试（alpha，beta）</li>
-</ol>
-<h3 id="白盒测试和黑盒测试">白盒测试和黑盒测试</h3>
-<ol>
-<li>白盒测试
-语句覆盖，判定覆盖，条件覆盖，判定/条件覆盖，条件组合覆盖，路径覆盖</li>
-<li>黑盒测试
-等价类划分，边值分析，错误推测，因果图</li>
-<li>缺陷的分类和级别
-分类：输入/输出错误，逻辑错误，计算错误，接口错误，数据错误
-级别：轻微，中等，使人不悦，影响使用，严重，非常严重，极为严重，无法容忍，灾难性，传染性</li>
-<li>调试
-排错策略：原始类，回溯类，排除类</li>
-</ol>
-<h3 id="评审方法">评审方法</h3>
-<p>软件需求评审，概要设计评审，详细设计评审，软件验证和确认评审，功能检查，物理检查，综合检查，管理评审</p>
-<p>注意：不应以测试代替评审，评审人员应关注产品而不应评论开发人员，评审人员应关注实质性问题，评审会议不应变为问题解决方案讨论会，评审应被安排进入项目计划，评审参与者应了解整个评审过程，评审人员事先应对评审材料充分了解，应重视评审的组织工作</p>
-<h3 id="验证与确认">验证与确认</h3>
-<p>验证：合同验证，过程验证，需求验证，设计验证，编码验证，集成验证，文档验证
-确认</p>
-<h3 id="测试自动化">测试自动化</h3>
-<p>测试用例生成，测试执行控制，测试结果对比，测试结果分析，总测试状况的统计与报表产生</p>
-<h3 id="面向对象测试">面向对象测试</h3>
-<p>OOA测试，OOD测试，OOP测试，单元测试，集成测试，系统测试</p>]]></description></item></channel></rss>
+<p>12 要素应用为我们提供了很好的架构指导，帮助我们：</p>]]></description></item></channel></rss>
