@@ -1,4 +1,6 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>所有文章 - Gethin</title><link>https://blog.gethin.online/posts/</link><description>所有文章 | Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Thu, 10 Dec 2026 22:30:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/posts/" rel="self" type="application/rss+xml"/><item><title>16GB Mac mini 上跑 Qwen4-35B-A3B：25 tok/s 那堵墙在哪</title><link>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</link><pubDate>Thu, 10 Dec 2026 22:30:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</guid><description>&lt;div class="featured-image">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>所有文章 - Gethin</title><link>https://blog.gethin.online/posts/</link><description>所有文章 | Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Sat, 12 Dec 2026 16:55:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/posts/" rel="self" type="application/rss+xml"/><item><title>Mac 本地 AI 为什么突然能用了：一条公式拆穿「快 4 倍」</title><link>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</link><pubDate>Sat, 12 Dec 2026 16:55:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</guid><description>&lt;div class="featured-image">
+                &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
+            &lt;/div>逐字看完 Leo Everyday Tech 的《Why Local AI on Mac Suddenly Works》后整理。视频用一条公式把量化、神经加速器、缓存、MTP、MLX、MoE、CUDA 全串起来，再套到 16GB M4 mini、64GB M5 Max、256GB M5 Ultra 三台机器上。附完整中英文字幕。</description></item><item><title>16GB Mac mini 上跑 Qwen4-35B-A3B：25 tok/s 那堵墙在哪</title><link>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</link><pubDate>Thu, 10 Dec 2026 22:30:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
             &lt;/div>看到一篇文章说 16GB M4 Mac mini 能跑 Qwen4-35B-A3B，还跑通了四个 coding agent 的 24 次高难任务。我手上正好是同型号的机器，就照着装了一遍。能跑，25 tok/s，但只有文章的 83%。为了找那 17%，我把投机解码、KV 量化、上下文长度、构建版本全试了一遍——最后发现墙不在软件侧。</description></item><item><title>双语字幕的两条链路：局域网跑本机，公网直连云</title><link>https://blog.gethin.online/bilingual-subtitles-two-paths/</link><pubDate>Sun, 06 Dec 2026 12:40:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/bilingual-subtitles-two-paths/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
@@ -2026,40 +2028,4 @@
 </span></span><span class="line"><span class="cl">                <span class="n">res</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="n">int_max</span><span class="p">,</span> <span class="n">res</span><span class="p">)</span> <span class="k">if</span> <span class="n">flag</span> <span class="o">==</span> <span class="mi">1</span> <span class="k">else</span> <span class="nb">min</span><span class="p">(</span><span class="o">-</span><span class="n">int_min</span><span class="p">,</span> <span class="n">res</span><span class="p">)</span>
 </span></span><span class="line"><span class="cl">            <span class="k">elif</span> <span class="n">cur</span> <span class="o">==</span> <span class="mi">1</span><span class="p">:</span>
 </span></span><span class="line"><span class="cl">                <span class="n">flag</span> <span class="o">=</span> <span class="mi">1</span> <span class="k">if</span> <span class="n">i</span> <span class="o">==</span> <span class="s1">&#39;+&#39;</span> <span class="k">else</span> <span class="o">-</span><span class="mi">1</span>
-</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">res</span><span class="o">*</span><span class="n">flag</span> </span></span></code></pre></div></div>]]></description></item><item><title>8种模型</title><link>https://blog.gethin.online/8-models/</link><pubDate>Thu, 17 Mar 2022 18:45:43 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/8-models/</guid><description><![CDATA[<div class="featured-image">
-                <img src="/images/content.jpg" referrerpolicy="no-referrer">
-            </div><h2 id="star">STAR</h2>
-<p>用于 工作总结、面试
-S 背景 基于什么样的情况
-T 任务 设定了什么样的目标
-A 行动 用了什么样的方案
-R 结果 得到了什么样的结果</p>
-<h2 id="scqa">SCQA</h2>
-<p>用于 开会、营销文案、演讲
-S 背景 基于什么样的情况
-C 冲突 遇到了什么问题
-Q 问题 需要如何解决
-A 回答 提出了什么样的方案</p>
-<h2 id="5w2h">5W2H</h2>
-<p>用于 计划、推动
-What 目的是什么
-why 为什么
-who 谁去做
-when 什么时候
-where 在哪</p>
-<p>how 方案是什么
-how much 成本是多少</p>
-<h2 id="which-one-is-better">which one is better</h2>
-<p>用于说服、争取</p>
-<h2 id="fossa">FOSSA</h2>
-<p>用于说服别人、处理投诉、跨部门沟通
-F 认同感受
-O 共同目标
-S 现状
-S 解决方案
-A 达成共识</p>
-<h2 id="yesand-法则">Yes+And 法则</h2>
-<p>用于拒绝别人</p>
-<p>正面的肯定
-肯定的原因
-自己的难处</p>]]></description></item></channel></rss>
+</span></span><span class="line"><span class="cl">        <span class="k">return</span> <span class="n">res</span><span class="o">*</span><span class="n">flag</span> </span></span></code></pre></div></div>]]></description></item></channel></rss>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="330" viewBox="0 0 680 330" role="img">
+<title>统一内存与独立显存的数据通路对比</title>
+<desc>Mac 的 CPU 与 GPU 共享同一块内存，权重零拷贝；NVIDIA 的显存放于 HBM，模型超出显存时需经 PCIe 逐层搬运。</desc>
+<style>
+:root{--ink:#1f2328;--muted:#5b6572;--line:#d8dee4;--surface:#ffffff;--chip:#f6f8fa;--mac:#0d9488;--nvda:#7c3aed}
+@media (prefers-color-scheme: dark){:root{--ink:#e6edf3;--muted:#9198a1;--line:#30363d;--surface:#0d1117;--chip:#161b22;--mac:#2dd4bf;--nvda:#a78bfa}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.th{font-size:14px;font-weight:500;fill:var(--ink)}
+.ts{font-size:12px;fill:var(--muted)}
+.band{fill:var(--chip);stroke:var(--line);stroke-width:1}
+.chip{fill:var(--surface);stroke:var(--line);stroke-width:1}
+</style>
+<defs>
+<marker id="arrowhead" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="var(--muted)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="680" height="330" fill="var(--surface)"/>
+<rect class="band" x="40" y="44" width="290" height="236" rx="14"/>
+<rect x="56" y="64" width="8" height="8" rx="2" fill="var(--mac)"/>
+<text class="th" x="70" y="68" dominant-baseline="central">Mac · 统一内存</text>
+<rect class="chip" x="56" y="88" width="258" height="48" rx="8"/>
+<text class="ts" x="185" y="112" fill="var(--ink)" text-anchor="middle" dominant-baseline="central">统一内存 · 最高 512GB</text>
+<line x1="185" y1="136" x2="185" y2="172" stroke="var(--muted)" stroke-width="1.5" marker-start="url(#arrowhead)" marker-end="url(#arrowhead)"/>
+<text x="196" y="154" font-size="11" fill="var(--muted)" dominant-baseline="central">同一总线 · 零拷贝</text>
+<rect class="chip" x="56" y="172" width="258" height="48" rx="8"/>
+<text class="ts" x="185" y="196" fill="var(--ink)" text-anchor="middle" dominant-baseline="central">GPU 核心 + 神经加速器</text>
+<text class="ts" x="56" y="242">权重只存一份，CPU 与 GPU 同址寻址</text>
+<text class="ts" x="56" y="260">没有「显存装不下」这个状态</text>
+<rect class="band" x="350" y="44" width="290" height="236" rx="14"/>
+<rect x="366" y="64" width="8" height="8" rx="2" fill="var(--nvda)"/>
+<text class="th" x="380" y="68" dominant-baseline="central">NVIDIA · HBM 分层</text>
+<rect class="chip" x="366" y="88" width="258" height="48" rx="8"/>
+<text class="ts" x="495" y="112" fill="var(--ink)" text-anchor="middle" dominant-baseline="central">系统内存 · offload 层</text>
+<line x1="495" y1="136" x2="495" y2="172" stroke="var(--muted)" stroke-width="1.5" marker-start="url(#arrowhead)" marker-end="url(#arrowhead)"/>
+<text x="506" y="154" font-size="11" fill="var(--muted)" dominant-baseline="central">PCIe 5.0 ×16 逐层搬</text>
+<rect class="chip" x="366" y="172" width="258" height="48" rx="8"/>
+<text class="ts" x="495" y="196" fill="var(--ink)" text-anchor="middle" dominant-baseline="central">HBM 32GB · 常驻层</text>
+<text class="ts" x="366" y="242">装得下：1.79 TB/s 全速跑</text>
+<text class="ts" x="366" y="260">装不下：每 token 等 PCIe</text>
+</svg>

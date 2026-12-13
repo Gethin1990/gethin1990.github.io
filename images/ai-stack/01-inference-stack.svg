@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="514" viewBox="0 0 680 514" role="img">
+<title>本地大模型推理技术栈：四层十二模块与平台强弱</title>
+<desc>模型层、运行时层、计算层、硬件层共十二个模块，逐一标注 Mac 或 NVIDIA 更强。</desc>
+<style>
+:root{--ink:#1f2328;--muted:#5b6572;--line:#d8dee4;--surface:#ffffff;--chip:#f6f8fa;--mac:#0d9488;--nvda:#7c3aed;--neutral:#8b949e}
+@media (prefers-color-scheme: dark){:root{--ink:#e6edf3;--muted:#9198a1;--line:#30363d;--surface:#0d1117;--chip:#161b22;--mac:#2dd4bf;--nvda:#a78bfa;--neutral:#6e7681}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.th{font-size:14px;font-weight:500;fill:var(--ink)}
+.ts{font-size:12px;fill:var(--muted)}
+.band{fill:var(--chip);stroke:var(--line);stroke-width:1}
+.chip{fill:var(--surface);stroke:var(--line);stroke-width:1}
+</style>
+<rect x="0" y="0" width="680" height="514" fill="var(--surface)"/>
+<rect class="band" x="40" y="40" width="600" height="94" rx="14"/>
+<text class="th" x="58" y="62" fill="var(--muted)" dominant-baseline="central">模型层 · 选什么模型</text>
+<rect class="chip" x="52" y="74" width="184" height="52" rx="8"/>
+<text class="th" x="64" y="93" dominant-baseline="central">权重精度</text>
+<rect x="64" y="106" width="7" height="7" rx="2" fill="var(--neutral)"/>
+<text class="ts" x="77" y="110" dominant-baseline="central">平手 · 都靠 4-bit</text>
+<rect class="chip" x="248" y="74" width="184" height="52" rx="8"/>
+<text class="th" x="260" y="93" dominant-baseline="central">稀疏结构 MoE</text>
+<rect x="260" y="106" width="7" height="7" rx="2" fill="var(--mac)"/>
+<text class="ts" x="273" y="110" dominant-baseline="central">Mac 强 · 容量换速度</text>
+<rect class="chip" x="444" y="74" width="184" height="52" rx="8"/>
+<text class="th" x="456" y="93" dominant-baseline="central">上下文窗口</text>
+<rect x="456" y="106" width="7" height="7" rx="2" fill="var(--mac)"/>
+<text class="ts" x="469" y="110" dominant-baseline="central">Mac 强 · KV 驻内存</text>
+<rect class="band" x="40" y="146" width="600" height="94" rx="14"/>
+<text class="th" x="58" y="168" fill="var(--muted)" dominant-baseline="central">运行时层 · 怎么调度</text>
+<rect class="chip" x="52" y="180" width="184" height="52" rx="8"/>
+<text class="th" x="64" y="199" dominant-baseline="central">推理引擎</text>
+<rect x="64" y="212" width="7" height="7" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="77" y="216" dominant-baseline="central">NVDA 强 · 生态成熟</text>
+<rect class="chip" x="248" y="180" width="184" height="52" rx="8"/>
+<text class="th" x="260" y="199" dominant-baseline="central">投机解码 MTP</text>
+<rect x="260" y="212" width="7" height="7" rx="2" fill="var(--neutral)"/>
+<text class="ts" x="273" y="216" dominant-baseline="central">平手 · 都吃算力</text>
+<rect class="chip" x="444" y="180" width="184" height="52" rx="8"/>
+<text class="th" x="456" y="199" dominant-baseline="central">前缀缓存</text>
+<rect x="456" y="212" width="7" height="7" rx="2" fill="var(--mac)"/>
+<text class="ts" x="469" y="216" dominant-baseline="central">Mac 略优 · 零拷贝</text>
+<rect class="band" x="40" y="252" width="600" height="94" rx="14"/>
+<text class="th" x="58" y="274" fill="var(--muted)" dominant-baseline="central">计算层 · 算力花在哪</text>
+<rect class="chip" x="52" y="286" width="184" height="52" rx="8"/>
+<text class="th" x="64" y="305" dominant-baseline="central">Prefill 长提示词</text>
+<rect x="64" y="318" width="7" height="7" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="77" y="322" dominant-baseline="central">NVDA 强 · 矩阵乘密集</text>
+<rect class="chip" x="248" y="286" width="184" height="52" rx="8"/>
+<text class="th" x="260" y="305" dominant-baseline="central">Decode 逐 token</text>
+<rect x="260" y="318" width="7" height="7" rx="2" fill="var(--mac)"/>
+<text class="ts" x="273" y="322" dominant-baseline="central">Mac 强 · 模型装得下</text>
+<rect class="chip" x="444" y="286" width="184" height="52" rx="8"/>
+<text class="th" x="456" y="305" dominant-baseline="central">视频 / 图像生成</text>
+<rect x="456" y="318" width="7" height="7" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="469" y="322" dominant-baseline="central">NVDA 强 · 绝对算力</text>
+<rect class="band" x="40" y="358" width="600" height="94" rx="14"/>
+<text class="th" x="58" y="380" fill="var(--muted)" dominant-baseline="central">硬件层 · 物理天花板</text>
+<rect class="chip" x="52" y="392" width="184" height="52" rx="8"/>
+<text class="th" x="64" y="411" dominant-baseline="central">内存容量</text>
+<rect x="64" y="424" width="7" height="7" rx="2" fill="var(--mac)"/>
+<text class="ts" x="77" y="428" dominant-baseline="central">Mac 强 · 512GB 统一</text>
+<rect class="chip" x="248" y="392" width="184" height="52" rx="8"/>
+<text class="th" x="260" y="411" dominant-baseline="central">内存带宽</text>
+<rect x="260" y="424" width="7" height="7" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="273" y="428" dominant-baseline="central">NVDA 强 · 1.79 TB/s</text>
+<rect class="chip" x="444" y="392" width="184" height="52" rx="8"/>
+<text class="th" x="456" y="411" dominant-baseline="central">互联与多卡</text>
+<rect x="456" y="424" width="7" height="7" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="469" y="428" dominant-baseline="central">NVDA 强 · NVLink</text>
+<rect x="52" y="466" width="8" height="8" rx="2" fill="var(--mac)"/>
+<text class="ts" x="66" y="470" dominant-baseline="central">Mac 更强</text>
+<rect x="160" y="466" width="8" height="8" rx="2" fill="var(--nvda)"/>
+<text class="ts" x="174" y="470" dominant-baseline="central">NVIDIA 更强</text>
+<rect x="300" y="466" width="8" height="8" rx="2" fill="var(--neutral)"/>
+<text class="ts" x="314" y="470" dominant-baseline="central">势均力敌或看场景</text>
+</svg>
