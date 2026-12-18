@@ -1,4 +1,6 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>软件工程 - 分类 - Gethin</title><link>https://blog.gethin.online/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</link><description>软件工程 - 分类 - Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Sat, 12 Dec 2026 16:55:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/" rel="self" type="application/rss+xml"/><item><title>Mac 本地 AI 为什么突然能用了：一条公式拆穿「快 4 倍」</title><link>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</link><pubDate>Sat, 12 Dec 2026 16:55:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</guid><description>&lt;div class="featured-image">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>软件工程 - 分类 - Gethin</title><link>https://blog.gethin.online/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/</link><description>软件工程 - 分类 - Gethin</description><generator>Hugo -- gohugo.io</generator><language>zh-cn</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Thu, 17 Dec 2026 13:45:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/" rel="self" type="application/rss+xml"/><item><title>我理想中的 Personal Agent：IoT 做眼耳手，小电脑做小脑，云端做大脑</title><link>https://blog.gethin.online/personal-agent-three-layers/</link><pubDate>Thu, 17 Dec 2026 13:45:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/personal-agent-three-layers/</guid><description>&lt;div class="featured-image">
+                &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
+            &lt;/div>一块带屏、带麦、带摄像头的 ESP32 开发板当眼耳手，一台能装包带走的 16GB Mac mini 当小脑，云端模型当大脑——这是我理想中的 Personal Agent。之前那六件事（家底账本、大闹天宫、QuantPulse、长视频流水线、Scrum-Superagent、esp-mosaico-vibe）现在接成了一条链：ESP32 → Mac mini（装包带走）→ WorkBuddy（指挥家）→ Scrum-Superagent（多智能体协作）→ 长视频 / 小程序 / 游戏 / 量化 / 建模。对着设备说一句话，装进包里的电脑开始干活，结果回到那块小屏幕上。这篇讲清楚每一层为什么存在、边界划在哪、成本怎么控，以及还有哪些没填上的坑。</description></item><item><title>Mac 本地 AI 为什么突然能用了：一条公式拆穿「快 4 倍」</title><link>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</link><pubDate>Sat, 12 Dec 2026 16:55:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/why-local-ai-on-mac-suddenly-works/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
             &lt;/div>逐字看完 Leo Everyday Tech 的《Why Local AI on Mac Suddenly Works》后整理。视频用一条公式把量化、神经加速器、缓存、MTP、MLX、MoE、CUDA 全串起来，再套到 16GB M4 mini、64GB M5 Max、256GB M5 Ultra 三台机器上。附完整中英文字幕。</description></item><item><title>16GB Mac mini 上跑 Qwen4-35B-A3B：25 tok/s 那堵墙在哪</title><link>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</link><pubDate>Thu, 10 Dec 2026 22:30:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/qwen4-35b-a3b-on-16gb-mac-mini/</guid><description>&lt;div class="featured-image">
                 &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
@@ -529,83 +531,4 @@ ABSD：分解功能，通过选择架构风格来事先质量和业务需求，�
 需求变动归类，制定架构演化计划，修改、增加或删除构件，更新构件的互相作用，构件组装与测试，技术评审</li>
 </ul>
 </li>
-</ul>]]></description></item><item><title>Scrum 学习笔记</title><link>https://blog.gethin.online/scrum-learning-notes/</link><pubDate>Mon, 22 Jun 2020 00:00:00 +0000</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/scrum-learning-notes/</guid><description><![CDATA[<div class="featured-image">
-                <img src="/images/content.jpg" referrerpolicy="no-referrer">
-            </div><blockquote>
-<p>Scrum Learning Notes</p>
-</blockquote>
-
-
-<div id="scrum" class="mindmap mindmap-md">
-    <ul>
-<li><a href="#scrum-%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0" rel="">Scrum 学习笔记</a>
-<ul>
-<li><a href="#%e7%90%86%e8%ae%ba%e4%b8%8e%e4%bb%b7%e5%80%bc%e8%a7%82" rel="">理论与价值观</a>
-<ul>
-<li><a href="#%e6%95%8f%e6%8d%b7%e5%ae%a3%e8%a8%80" rel="">敏捷宣言</a></li>
-<li><a href="#5-%e4%b8%aa%e4%bb%b7%e5%80%bc%e8%a7%82" rel="">5 个价值观</a></li>
-<li><a href="#8-%e5%a4%a7%e4%bb%b7%e5%80%bc%e8%a7%82" rel="">8 大价值观</a></li>
-<li><a href="#12-%e4%b8%aa%e5%8e%9f%e5%88%99" rel="">12 个原则</a></li>
-<li><a href="#3-%e4%b8%aa%e8%a7%92%e8%89%b2" rel="">3 个角色</a></li>
-<li><a href="#3-%e4%b8%aa%e5%b7%a5%e4%bb%b6" rel="">3 个工件</a></li>
-<li><a href="#5-%e4%b8%aa%e6%b4%bb%e5%8a%a8" rel="">5 个活动</a></li>
-</ul>
-</li>
-<li><a href="#%e4%bc%b0%e7%ae%97%e4%b8%8e%e8%ae%a1%e5%88%92" rel="">估算与计划</a>
-<ul>
-<li><a href="#%e8%ae%a1%e5%88%92%e5%a4%b1%e8%b4%a5%e7%9a%84%e5%8e%9f%e5%9b%a0" rel="">计划失败的原因</a></li>
-<li><a href="#%e4%bc%b0%e7%ae%97%e5%a4%a7%e5%b0%8f%e7%9a%84%e7%ad%96%e7%95%a5" rel="">估算大小的策略</a></li>
-<li><a href="#%e4%b8%ba%e4%bb%b7%e5%80%bc%e5%88%b6%e5%ae%9a%e8%ae%a1%e5%88%92" rel="">为价值制定计划</a>
-<ul>
-<li><a href="#%e7%a1%ae%e5%ae%9a%e4%bc%98%e5%85%88%e7%ba%a7%e5%9b%a0%e7%b4%a0" rel="">确定优先级因素</a></li>
-<li><a href="#%e7%a1%ae%e5%ae%9a%e6%b8%b4%e6%9c%9b%e5%ba%a6%e4%bc%98%e5%85%88%e7%ba%a7" rel="">确定渴望度优先级</a></li>
-</ul>
-</li>
-<li><a href="#%e5%88%86%e8%a7%a3%e7%94%a8%e6%88%b7%e6%95%85%e4%ba%8b" rel="">分解用户故事</a>
-<ul>
-<li><a href="#%e7%94%a8%e6%88%b7%e6%95%85%e4%ba%8b%e7%9a%84%e5%85%ad%e4%b8%aa%e7%89%b9%e6%80%a7---invest" rel="">用户故事的六个特性 - INVEST</a></li>
-</ul>
-</li>
-<li><a href="#%e7%a1%ae%e5%ae%9a%e7%bb%8f%e6%b5%8e%e4%bc%98%e5%85%88%e7%ba%a7" rel="">确定经济优先级</a></li>
-</ul>
-</li>
-<li><a href="#%e4%bc%9a%e8%ae%ae%e4%b8%8e%e5%ae%9e%e6%88%98" rel="">会议与实战</a>
-<ul>
-<li><a href="#product-bocklog-refinement" rel="">Product Bocklog Refinement</a>
-<ul>
-<li><a href="#%e6%a1%86%e6%9e%b6-skeleton" rel="">框架 Skeleton</a></li>
-<li><a href="#%e5%a4%87%e5%bf%98%e5%bd%95-cheat-sheet" rel="">备忘录 Cheat Sheet</a></li>
-</ul>
-</li>
-<li><a href="#sprint-planning" rel="">Sprint Planning</a>
-<ul>
-<li><a href="#part-i" rel="">PART I</a></li>
-<li><a href="#part-ii" rel="">PART II</a></li>
-</ul>
-</li>
-<li><a href="#spint-review-%e6%a1%86%e6%9e%b6" rel="">Spint Review 框架</a></li>
-<li><a href="#sprint-retrospective" rel="">Sprint Retrospective</a></li>
-<li><a href="#%e5%8f%91%e5%b8%83%e8%ae%a1%e5%88%92%e7%ad%96%e7%95%a5" rel="">发布计划策略</a></li>
-<li><a href="#%e8%bf%ad%e4%bb%a3%e8%ae%a1%e5%88%92%e7%ad%96%e7%95%a5" rel="">迭代计划策略</a></li>
-<li><a href="#%e4%bc%b0%e7%ae%97%e9%80%9f%e5%ba%a6%e7%ad%96%e7%95%a5" rel="">估算速度策略</a></li>
-</ul>
-</li>
-<li><a href="#%e6%9c%89%e6%95%88%e5%8e%9f%e5%9b%a0%e4%b8%8e%e6%8c%87%e5%af%bc%e5%8e%9f%e5%88%99" rel="">有效原因与指导原则</a>
-<ul>
-<li><a href="#%e6%95%8f%e6%8d%b7%e8%ae%a1%e5%88%92%e6%9c%89%e6%95%88%e5%8e%9f%e5%9b%a0" rel="">敏捷计划有效原因</a></li>
-<li><a href="#%e6%95%8f%e6%8d%b7%e4%bc%b0%e7%ae%97%e5%92%8c%e8%ae%a1%e5%88%92%e7%9a%84-12-%e6%9d%a1%e6%8c%87%e5%af%bc%e5%8e%9f%e5%88%99" rel="">敏捷估算和计划的 12 条指导原则</a></li>
-</ul>
-</li>
-</ul>
-</li>
-</ul>
-
-</div>
-<h1 id="scrum-学习笔记">Scrum 学习笔记</h1>
-<h2 id="理论与价值观">理论与价值观</h2>
-<p>在有限的时间（TimeBox）里 团队一起合作（Work Together），我们彼此信任（Trust）并发挥自我最大的能力和优势（Do The Best），持续不断的交付（CI，CD）可用、有价值（Usable，Valuable）的软件，赢得客户的满意。</p>
-<h3 id="敏捷宣言">敏捷宣言</h3>
-<p><strong>个体和互动 高于 流程和工具</strong> （合作，信赖）<br>
-<strong>工作的软件 高于 详尽的文档</strong> （产品增量）<br>
-<strong>客户合作 高于 合同谈判</strong>（同一组织）<br>
-<strong>响应变化 高于 遵循计划</strong>（公开，透明）</p>]]></description></item></channel></rss>
+</ul>]]></description></item></channel></rss>

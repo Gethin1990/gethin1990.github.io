@@ -1,4 +1,6 @@
-<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Gethin</title><link>https://blog.gethin.online/en/</link><description>GETHIN's BLOG</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Sat, 12 Dec 2026 16:55:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/en/index.xml" rel="self" type="application/rss+xml"/><item><title>Why Local AI on Mac Suddenly Works: One Napkin Formula Debunks '4x Faster'</title><link>https://blog.gethin.online/en/why-local-ai-on-mac-suddenly-works/</link><pubDate>Sat, 12 Dec 2026 16:55:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/en/why-local-ai-on-mac-suddenly-works/</guid><description><![CDATA[<div class="featured-image">
+<rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title>Gethin</title><link>https://blog.gethin.online/en/</link><description>GETHIN's BLOG</description><generator>Hugo -- gohugo.io</generator><language>en</language><managingEditor>gexu1990@hotmail.com (Gethin)</managingEditor><webMaster>gexu1990@hotmail.com (Gethin)</webMaster><lastBuildDate>Thu, 17 Dec 2026 13:45:00 +0800</lastBuildDate><atom:link href="https://blog.gethin.online/en/index.xml" rel="self" type="application/rss+xml"/><item><title>My Ideal Personal Agent: IoT for Eyes, Ears and Hands, a Small Computer for the Cerebellum, the Cloud for the Brain</title><link>https://blog.gethin.online/en/personal-agent-three-layers/</link><pubDate>Thu, 17 Dec 2026 13:45:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/en/personal-agent-three-layers/</guid><description>&lt;div class="featured-image">
+                &lt;img src="/images/content.jpg" referrerpolicy="no-referrer">
+            &lt;/div>An ESP32 board with a screen, a microphone and a camera as the eyes, ears and hands; a 16GB Mac mini you can unplug and carry in a bag as the cerebellum; cloud models as the brain — that is my ideal personal agent. The six things from my earlier post (household ledger, Havoc in Heaven, QuantPulse, the long-video pipeline, Scrum-Superagent, esp-mosaico-vibe) are now wired into one chain: ESP32 → Mac mini (pack it and go) → WorkBuddy (the conductor) → Scrum-Superagent (multi-agent collaboration) → long video / mini program / game / quant / modeling. Say one sentence to the device, and the computer in your bag gets to work; the result comes back to that small screen. This post explains why each layer exists, where the boundaries are, how the cost stays under control, and which pits are still open.</description></item><item><title>Why Local AI on Mac Suddenly Works: One Napkin Formula Debunks '4x Faster'</title><link>https://blog.gethin.online/en/why-local-ai-on-mac-suddenly-works/</link><pubDate>Sat, 12 Dec 2026 16:55:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/en/why-local-ai-on-mac-suddenly-works/</guid><description><![CDATA[<div class="featured-image">
                 <img src="/images/content.jpg" referrerpolicy="no-referrer">
             </div>A write-up after going through the full transcript of Leo Everyday Tech&rsquo;s &lsquo;Why Local AI on Mac Suddenly Works&rsquo;. One formula ties together quantization, Neural Accelerators, caching, MTP, MLX, MoE and CUDA, then gets applied to three machines: a 16 GB M4 Mac mini, a 64 GB M5 Max and a 256 GB M5 Ultra. Full English and Chinese transcripts included.]]></description></item><item><title>Running Qwen4-35B-A3B on a 16 GB Mac mini: Where the 25 tok/s Wall Comes From</title><link>https://blog.gethin.online/en/qwen4-35b-a3b-on-16gb-mac-mini/</link><pubDate>Thu, 10 Dec 2026 22:30:00 +0800</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/en/qwen4-35b-a3b-on-16gb-mac-mini/</guid><description><![CDATA[<div class="featured-image">
                 <img src="/images/content.jpg" referrerpolicy="no-referrer">
@@ -413,28 +415,4 @@ My wife found a funny place in dazhong dianping (大众点评) app. The place is
 </ol>
 <h2 id="docker--kubernetes">Docker &amp; Kubernetes</h2>
 <p>Docker is the popular way which implement container.
-Other way ex. Azure Service Fabric, Amazon Elastic Container Service</p>]]></description></item><item><title>How to setup kubernetes on Azure</title><link>https://blog.gethin.online/en/how-to-setup-kubernetes-on-azure/</link><pubDate>Sun, 01 Mar 2020 00:00:00 +0000</pubDate><author>gexu1990@hotmail.com (Gethin)</author><guid>https://blog.gethin.online/en/how-to-setup-kubernetes-on-azure/</guid><description><![CDATA[<div class="featured-image">
-                <img src="/images/content.jpg" referrerpolicy="no-referrer">
-            </div><h3 id="step-1-how-to-set-aks-cluster-in-azure">Step 1. How to set AKS Cluster in Azure</h3>
-<p>This step could reference the official documents as below,
-<a href="https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough-portal" title="https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough-portal" target="_blank" rel="noopener noreffer ">https://docs.microsoft.com/en-us/azure/aks/kubernetes-walkthrough-portal</a></p>
-<h3 id="step-2-open-the-could-shell">Step 2 Open the could shell</h3>
-<p>)</p>
-<p>The link as <a href="https://shell.azure.com/" target="_blank" rel="noopener noreffer ">https://shell.azure.com/</a></p>
-<p>And input the Command as below</p>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
-    <div class="code-header language-bash">
-        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
-        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
-        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
-    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">az aks get-credentials --resource-group AKSGroup --name AKSCluster</span></span></code></pre></div></div>
-<h3 id="step-3-install-prometheus">Step 3 install Prometheus</h3>
-<p><strong>How to create change nampspace :</strong></p>
-<div class="code-block code-line-numbers open" style="counter-reset: code-block 0">
-    <div class="code-header language-bash">
-        <span class="code-title"><i class="arrow fas fa-angle-right" aria-hidden="true"></i></span>
-        <span class="ellipses"><i class="fas fa-ellipsis-h" aria-hidden="true"></i></span>
-        <span class="copy" title="Copy to clipboard"><i class="far fa-copy" aria-hidden="true"></i></span>
-    </div><div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">kuebctl create ns monitoring
-</span></span><span class="line"><span class="cl">kubectl config set-context --current --namespace<span class="o">=</span>monitoring</span></span></code></pre></div></div>
-<p><strong>The install command as below,</strong></p>]]></description></item></channel></rss>
+Other way ex. Azure Service Fabric, Amazon Elastic Container Service</p>]]></description></item></channel></rss>
